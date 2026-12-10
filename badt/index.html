@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chính sách quyền riêng tư — BADT</title>
+  <style>
+    :root {
+      --primary: #0d6efd;
+      --primary-dark: #0b5ed7;
+      --text: #1f2937;
+      --text-muted: #5b6472;
+      --border: #e9ecef;
+      --bg: #f4f6f9;
+      --card-bg: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 24px 16px;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background-color: var(--card-bg);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      color: #fff;
+      padding: 36px 40px;
+    }
+
+    .header .badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .header h1 {
+      margin: 0 0 8px;
+      font-size: 26px;
+    }
+
+    .header p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 15px;
+    }
+
+    .content {
+      padding: 8px 40px 40px;
+    }
+
+    section {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+    }
+
+    section h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 17px;
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    section h2 .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: #e7f1ff;
+      flex-shrink: 0;
+      font-size: 16px;
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .callout {
+      background: #f0f6ff;
+      border: 1px solid #d6e8ff;
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      padding: 18px 40px;
+      background: #fafbfc;
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .header, .content, .footer {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="badge">Privacy Policy</span>
+      <h1>Chính sách quyền riêng tư</h1>
+      <p id="intro"></p>
+    </div>
+
+    <div class="content">
+      <section>
+        <h2><span class="icon">🏥</span>Ứng dụng dành cho ai</h2>
+        <p>Ứng dụng <strong>BADT</strong> chỉ dành cho <strong>nhân viên y tế</strong> (bác sĩ, điều dưỡng) của bệnh viện, dùng để xem bệnh án nội trú, đính kèm hồ sơ và ký số. Tài khoản do bệnh viện cấp và quản lý; người dân không đăng ký được tài khoản.</p>
+      </section>
+
+      <section>
+        <h2><span class="icon">📋</span>Dữ liệu ứng dụng thu thập và sử dụng</h2>
+        <p><strong>Tài khoản đăng nhập:</strong> tên đăng nhập và mật khẩu, gửi đến máy chủ của bệnh viện để xác thực. Mật khẩu không được lưu trên máy. Phiên đăng nhập (token) được cất trong kho lưu trữ bảo mật của điện thoại. Tên đăng nhập chỉ được ghi nhớ trên máy khi bạn chọn ghi nhớ.</p>
+        <p><strong>Mã thiết bị:</strong> mã định danh của điện thoại (Android ID trên Android, mã nhà phát hành trên iOS), gửi cùng lúc đăng nhập. Bệnh viện dùng để nhận biết thiết bị đang truy cập và chặn thiết bị bị mất hoặc vi phạm. Mã này không dùng để quảng cáo.</p>
+        <p><strong>Mã thông báo (token) Firebase:</strong> dùng để gửi thông báo đến điện thoại của bạn.</p>
+        <p><strong>Dữ liệu bệnh án:</strong> thông tin người bệnh, chỉ định, kết quả xét nghiệm, chẩn đoán hình ảnh, giấy tờ cần ký… được tải từ máy chủ của bệnh viện để hiển thị theo quyền của tài khoản. Ứng dụng không thu thập dữ liệu này cho mục đích riêng.</p>
+        <p><strong>Ảnh, tệp đính kèm:</strong> ảnh chụp hoặc tệp bạn chọn để đính kèm hồ sơ được gửi lên máy chủ của bệnh viện.</p>
+        <p><strong>Ứng dụng không thu thập:</strong> vị trí, danh bạ, tin nhắn, âm thanh.</p>
+      </section>
+
+      <section>
+        <h2><span class="icon">📷</span>Quyền truy cập trên điện thoại</h2>
+        <p><strong>Camera:</strong> chỉ dùng khi bạn chụp giấy tờ hoặc quét mã người bệnh.</p>
+        <p><strong>Thư viện ảnh / tệp:</strong> chỉ dùng khi bạn chọn giấy tờ để đính kèm hồ sơ.</p>
+        <p><strong>Thông báo:</strong> để nhận thông báo từ bệnh viện (có thể tắt trong cài đặt điện thoại).</p>
+      </section>
+
+      <section>
+        <h2><span class="icon">🔗</span>Chia sẻ dữ liệu</h2>
+        <p>Dữ liệu được gửi đến máy chủ của bệnh viện. Mã thông báo được xử lý qua dịch vụ Firebase Cloud Messaging của Google để gửi thông báo. Chúng tôi <strong>không bán</strong> và không chia sẻ dữ liệu cho bên thứ ba vì mục đích quảng cáo.</p>
+      </section>
+
+      <section>
+        <h2><span class="icon">🗄️</span>Lưu trữ và thời gian giữ</h2>
+        <p>Dữ liệu bệnh án và nhật ký đăng nhập (gồm mã thiết bị) được lưu tại hệ thống của bệnh viện theo quy định về hồ sơ bệnh án và an toàn thông tin. Trên điện thoại chỉ có phiên đăng nhập và các thiết lập của ứng dụng; đăng xuất sẽ xoá phiên đăng nhập.</p>
+      </section>
+
+      <section>
+        <h2><span class="icon">🗑️</span>Yêu cầu xoá hoặc chỉnh sửa dữ liệu</h2>
+        <div class="callout">
+          Tài khoản và dữ liệu do bệnh viện quản lý. Để yêu cầu khoá tài khoản, xoá hoặc chỉnh sửa dữ liệu của bạn, vui lòng liên hệ: <a id="email-delete" href="#"></a>.
+          Chúng tôi sẽ xử lý trong vòng <strong>7 ngày làm việc</strong>.
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="icon">🔒</span>Bảo mật</h2>
+        <p>Kết nối giữa ứng dụng và máy chủ được mã hoá. Quyền xem dữ liệu phụ thuộc vào tài khoản và khoa phòng được bệnh viện phân quyền.</p>
+      </section>
+
+      <section>
+        <h2><span class="icon">✉️</span>Liên hệ</h2>
+        <p>Nếu bạn có câu hỏi, vui lòng liên hệ: <a id="email-contact" href="#"></a>.</p>
+      </section>
+    </div>
+
+    <div class="footer">
+      © <span id="year"></span> <span id="app-footer-name"></span>. Đã đăng ký bản quyền.
+    </div>
+  </div>
+
+  <script>
+    // Mỗi viện 1 key (?app=<key>); thêm viện mới thì thêm 1 mục.
+    const data = {
+      nhidong2badt: { name: "BADT - Bệnh viện Nhi Đồng 2", email: "ttsoft@gmail.com" },
+      default: { name: "BADT", email: "ttsoft@gmail.com" }
+    };
+    const params = new URLSearchParams(window.location.search);
+    const key = params.get("app")?.toLowerCase() || "default";
+    const info = data[key] || data["default"];
+
+    document.getElementById("intro").innerHTML = `Ứng dụng <strong>${info.name}</strong> cam kết bảo vệ quyền riêng tư của người dùng.`;
+    document.getElementById("app-footer-name").textContent = info.name;
+    document.getElementById("year").textContent = new Date().getFullYear();
+    [document.getElementById("email-delete"), document.getElementById("email-contact")].forEach((el) => {
+      el.href = `mailto:${info.email}`;
+      el.textContent = info.email;
+    });
+  </script>
+</body>
+</html>
